@@ -10,7 +10,7 @@ from openpyxl import load_workbook
 
 HERE = Path(__file__).parent
 RESULTS, DOCS = HERE / "results", HERE / "docs"
-WORKER_URL = "https://restaurant-finder.suhas1999.workers.dev"  # Cloudflare Worker in worker/
+WORKER_URL = "https://restaurant-finder.morisettysuhas.workers.dev"  # Cloudflare Worker in worker/
 
 CSS = """
 :root{--bg:#f6f4ef;--card:#fff;--text:#1d1d1f;--muted:#6b6b70;--accent:#c2410c;--star:#f59e0b;--line:#e7e3da}
